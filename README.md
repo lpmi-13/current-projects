@@ -953,3 +953,8 @@ look at these for templates:
 - 3D scene of workload decks, a Pending "harbor", karpenter building nodes, and zone terraces where pods are packed by requests but glow by usage, plus a flat view with the same state
 - main failure modes where pod scaling and node scaling fight: NodePool limits, zone spread + insufficient capacity, subnet IP exhaustion, cold starts from zero with KEDA, consolidation thrash, preemption instead of waiting for a node, PDBs blocking node rotation, and requests that don't match usage
 - check the model's claims against real kube-scheduler/HPA/KEDA/karpenter on kind + KWOK in a labctl VM, and a short-lived EKS cluster for the AWS-specific timings and VPC CNI behavior
+
+## 244) security ctf visualizer
+- run https://github.com/juice-shop/multi-juicer on an iximiuz labs playground
+- ceaft a spectator UI based on https://inroads.acm.org/article.cfm?aid=2746408#1
+- make it public and announce it in advance
