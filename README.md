@@ -6,11 +6,6 @@
 # don't have more than three things on the go at once
 ```
 
-## 240) worked examples of searching in kibana
-- generate some simple scenarios involving a slow search service
-- record headless browser via playwright cli with an on-screen cursor to show what searching/filtering/drilling down looks like
-- stretch goal is an interactive websockets service that helps users do this themselves with various degrees of fading (interface of how the users interact with the system TBD)
-
 ## 222) Generate minimal pairs with AI
 
 - use https://github.com/coqui-ai/TTS to generate a bunch of minimal pairs via AI-generated voices.
